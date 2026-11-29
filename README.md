@@ -4,7 +4,7 @@
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Language](https://img.shields.io/badge/language-HTML%2FCSS%2FJS-blue)
-![GitHub stars](https://img.shields.io/github/stars/ZHCOOL520/2019-card?style=social)
+![GitHub stars](https://img.shields.io/github/stars/BOMODCN/2019-card?style=social)
 
 ---
 
@@ -151,7 +151,7 @@ let travelConfig = {
 
 ## 链接
 
-- GitHub：[https://github.com/ZHCOOL520/2019-card](https://github.com/ZHCOOL520/2019-card)
+- GitHub：[https://github.com/BOMODCN/2019-card](https://github.com/BOMODCN/2019-card)
 - 在线示例：[https://zhcool520.xyz/2019-card/](https://zhcool520.xyz/2019-card/)
 - 作者B站：[https://space.bilibili.com/1414910921](https://space.bilibili.com/1414910921)
 
@@ -164,3 +164,14 @@ let travelConfig = {
 *本文档由 AI 生成*
 
 </div>
+
+---
+
+## 作者与项目地址
+
+| 项目 | 说明 |
+| --- | --- |
+| 原作者账号 | **ZHCOOL520**（BOMOD 使用过的旧 GitHub 用户名，现已不指向本项目） |
+| 原项目地址 | <https://github.com/ZHCOOL520/2019-card>（旧用户名已失效，链接可能打不开） |
+| 现作者 | **BOMOD** — <https://github.com/BOMODCN> |
+| 现项目地址 | <https://github.com/BOMODCN/2019-card> |
