@@ -63,7 +63,7 @@ node server.js
 
 ### 在线体验
 
-[https://zhcool520.xyz/2019-card/](https://zhcool520.xyz/2019-card/)
+[https://bomod.cn/2019-card/](https://bomod.cn/2019-card/)
 
 ---
 
@@ -152,7 +152,7 @@ let travelConfig = {
 ## 链接
 
 - GitHub：[https://github.com/BOMODCN/2019-card](https://github.com/BOMODCN/2019-card)
-- 在线示例：[https://zhcool520.xyz/2019-card/](https://zhcool520.xyz/2019-card/)
+- 在线示例：[https://bomod.cn/2019-card/](https://bomod.cn/2019-card/)
 - 作者B站：[https://space.bilibili.com/1414910921](https://space.bilibili.com/1414910921)
 
 ---
